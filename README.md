@@ -1,21 +1,21 @@
 # buddy-task-checkup
 
-> 你的Buddy定时任务体检了吗？ —— 一个符合 `SKILL.md` 规范的 Agent 技能包。
+> Have You Checked Your Buddy's Scheduled Tasks? — an Agent skill package compliant with the `SKILL.md` specification.
 
-五步给定时任务做体检，揪出空跑重复没人看。
+Audit your scheduled tasks in five steps: catch idle runs, duplicates and unread outputs, list uncovered gaps, then act — all processed locally, nothing leaves your machine.
 
-## 这个技能做什么
+## What this skill does
 
-你的定时任务定完就没人管了？空跑的、重复的、产出没人看的任务在悄悄烧掉时间和注意力。这套「定时任务体检法」五步照见现状：盘点列清单、三类逐条判、三色报告、空白清单发现有活没人接、处置落地。全程本地处理，数据不出你的机器。
+Audit your scheduled tasks in five steps: catch idle runs, duplicates and unread outputs, list uncovered gaps, then act — all processed locally, nothing leaves your machine.
 
-## 用法
+## Usage
 
-把本仓库的 `SKILL.md` 作为技能定义导入你的 Agent（WorkBuddy / Claude / 其他支持 SKILL.md 规范的助手），按 SKILL.md 内的说明调用。纯本地运行，无需联网。
+Import this repository's `SKILL.md` into your Agent (WorkBuddy / Claude / any assistant supporting the SKILL.md spec) and use it as described inside. Runs fully locally; no network required.
 
-## 来自
+## About
 
-一人公司自动化工厂（Davy）。同族技能均为免费开源，MIT 许可。
+Built by a one-person automation factory (Davy). All skills in this family are free and open source under the MIT license.
 
 ---
 
-完整能力说明见 [SKILL.md](SKILL.md)。
+See [SKILL.md](SKILL.md) for the full capability description.
